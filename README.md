@@ -6,9 +6,9 @@
 
 ## 👩‍💻 Team Members
 
+* Khansa Malik(24P-0019)
 * Rabeesha Ijaz (24P-0015)
 * Tooba Ali Asghar (24P-0030)
-* Khansa Malik (24P-0019)
 * Zafar Ullah Khan (24P-0021)
 * Inam Ullah (24P-0009)
 
